@@ -19,10 +19,11 @@ const crypto = require('crypto');
 const COOKIE_SOCIO = 'soci_strumento';
 const DURATA_SESSIONE_SEC = 60 * 60 * 24 * 7; // 7 giorni
 
-// Dove si entra. Dopo il cambio di dominio basta cambiare la variabile
-// d'ambiente SITO_SOCI_URL su Vercel.
+// Dove si entra. Dal 2026-09-21 il sito è su www.infonodes.org (era su
+// infonodes-new-website.vercel.app): questo è ora l'indirizzo predefinito. La
+// variabile d'ambiente SITO_SOCI_URL su Vercel lo può comunque sovrascrivere.
 function sitoSoci() {
-  return (process.env.SITO_SOCI_URL || 'https://infonodes-new-website.vercel.app')
+  return (process.env.SITO_SOCI_URL || 'https://www.infonodes.org')
     .trim()
     .replace(/\/+$/, '');
 }
