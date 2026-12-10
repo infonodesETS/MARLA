@@ -1,6 +1,6 @@
 {
   "lastUpdated": "2026-12-10",
-  "totale": 33,
+  "totale": 34,
   "materiali": [
     {
       "id": "calvairate",
@@ -29,6 +29,30 @@
         "speculazione edilizia"
       ],
       "descrizione": "Reportage fotografico, con inserti video, sul quartiere di Calvairate a Milano e in particolare il complesso di case popolari \"Ettore Ponti\", in via del Turchino. Il reportage racconta le trasformazioni del quartiere attraverso le parobele di vita e le parole di quattro abitanti delle case popolari."
+    },
+    {
+      "id": "in-their-sights",
+      "sezione": "letture",
+      "titolo": "In their sights - An Overview of US, Israeli and UK Military AI Targeting Systems",
+      "autori": [],
+      "tipi": [
+        "ricerca"
+      ],
+      "piattaforma": "Drone Wars UK\nAutore: Drone Wars UK",
+      "url": "https://dronewars.net/wp-content/uploads/2026/12/DW-In-their-sights-DIGITAL.pdf",
+      "pdf": null,
+      "anno": 2026,
+      "data": "",
+      "keywords": [
+        "LAWS",
+        "killer robots",
+        "auonomous weapons",
+        "drones",
+        "IDF",
+        "US",
+        "AI targeting systems"
+      ],
+      "descrizione": "Although the weapons and software used in modern warfare are often framed in terms of their accuracy and precision, wars in Gaza and Iran in which AI- enabled targeting systems have been employed have resulted in large numbers of civilian deaths."
     },
     {
       "id": "platformicide-of-palestine",
